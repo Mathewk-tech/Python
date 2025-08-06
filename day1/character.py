@@ -19,3 +19,4 @@ def non_repeating_char(x):
         if counts[char] == 1:
             return char
     return None
+print(non_repeating_char("Swiss"))
